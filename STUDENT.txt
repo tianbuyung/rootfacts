@@ -1,1 +1,1 @@
-APP_URL=
+APP_URL=https://whimsical-taffy-c0aa4f.netlify.app
